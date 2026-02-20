@@ -1,0 +1,17 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# WhisperX 議事録ジェネレーター – Python 依存パッケージ
+#
+# 【重要】PyTorch (CUDA) は pip index では配布されていないため、
+#         先に手動インストールが必要です（README の手順を参照してください）。
+# ──────────────────────────────────────────────────────────────────────────────
+
+# GUI
+PySide6>=6.6.0
+
+# 音声文字起こし + 話者分離
+# PyTorch CUDA 版は事前に以下でインストール:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+whisperx>=3.1.1
+
+# PyInstaller (exe 化する場合のみ)
+pyinstaller>=6.3.0
